@@ -24,7 +24,7 @@ def init_db():
         con.execute('''CREATE TABLE IF NOT EXISTS tickets (
             id INTEGER PRIMARY KEY AUTOINCREMENT, pnr TEXT NOT NULL,
             phone TEXT NOT NULL, passenger TEXT NOT NULL, filename TEXT NOT NULL)''')
-
+init_db()
 @app.route('/', methods=['GET', 'POST'])
 def home():
     if request.method == 'POST':
